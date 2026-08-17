@@ -1,0 +1,12 @@
+*{
+  font-family: "Barlow", sans-serif;
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  color:#e7e7e7;
+  background: black;
+}
+

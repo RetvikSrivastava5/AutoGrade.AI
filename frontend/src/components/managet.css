@@ -1,0 +1,305 @@
+/* ===== PAGE WRAPPER ===== */
+.mg-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  font-family: Arial, sans-serif;
+  color: #00ff99;
+}
+
+/* ===== MAIN CARD ===== */
+.mg-box {
+  display: flex;
+  gap: 30px;
+  width: 95%;
+  max-width: 1100px;
+  padding: 40px;
+  background: rgba(0, 0, 0, 0.9);
+  border-radius: 20px;
+  box-shadow: 0 0 25px #00ff99;
+}
+
+/* ===== LEFT SECTION (FORM) ===== */
+.mg-left {
+  width: 35%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.mg-left h1 {
+  margin-bottom: 5px;
+}
+
+.mg-left p {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+/* Inputs */
+.mg-left input {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #00ff99;
+  background: black;
+  color: #00ff99;
+  outline: none;
+}
+
+.mg-left input::placeholder {
+  color: #00ff99aa;
+}
+
+/* Add Teacher button */
+.mg-left button {
+  margin-top: 10px;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  background: #00ff99;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.mg-left button:hover {
+ background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  color: #00ff99;
+  box-shadow: 0 0 15px #00ff99;
+}
+
+/* ===== RIGHT SECTION (TABLE) ===== */
+.mg-right {
+  width: 65%;
+  overflow-x: auto;
+}
+
+/* Table */
+.mg-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.mg-table th,
+.mg-table td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #00ff9933;
+}
+
+.mg-table th {
+  text-transform: uppercase;
+  font-size: 13px;
+}
+
+.mg-table tr:hover {
+  background: rgba(0, 255, 153, 0.05);
+}
+
+/* Action buttons */
+.mg-table button {
+  padding: 6px 14px;
+  border-radius: 8px;
+  border: none;
+  background: #00ff99;
+  color: black;
+  cursor: pointer;
+  font-size: 12px;
+  transition: 0.3s;
+}
+
+.mg-table button:hover {
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  color: #00ff99;
+  box-shadow: 0 0 25px #00ff99, 0 0 50px #00ff99;
+  transform: translateY(-2px);
+}
+
+/* Empty table message */
+.mg-table td[colspan] {
+  padding: 20px;
+  opacity: 0.7;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+  .mg-box {
+    flex-direction: column;
+  }
+
+  .mg-left,
+  .mg-right {
+    width: 100%;
+  }
+}
+.attendance-chart {
+  margin-top: 30px;
+  width: 100%;
+  height: 320px;   /* 🔥 REQUIRED */
+}
+
+.attendance-chart h3 {
+  color: #00ff99;
+  margin-bottom: 10px;
+}
+/* ===== ATTENDANCE CHART CONTROLS ===== */
+.attendance-chart {
+  margin-top: 30px;
+  width: 100%;
+  height: 360px;
+  padding: 15px;
+  border-radius: 15px;
+  background: rgba(0, 0, 0, 0.6);
+  box-shadow: inset 0 0 15px #00ff9933;
+}
+
+.attendance-chart h3 {
+  color: #00ff99;
+  margin-bottom: 10px;
+}
+
+/* Toggle button wrapper */
+.attendance-chart .chart-toggle {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+/* Toggle buttons */
+.attendance-chart .chart-toggle button {
+  padding: 6px 16px;
+  border-radius: 20px;
+  border: 1px solid #00ff99;
+  background: black;
+  color: #00ff99;
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+/* Active state */
+.attendance-chart .chart-toggle button.active-present {
+  background: #00ff99;
+  color: black;
+  box-shadow: 0 0 12px #00ff99;
+}
+
+.attendance-chart .chart-toggle button.active-absent {
+  background: #ff5252;
+  color: black;
+  border-color: #ff5252;
+  box-shadow: 0 0 12px #ff5252;
+}
+
+/* Hover */
+.attendance-chart .chart-toggle button:hover {
+  transform: translateY(-1px);
+}
+/* Wrapper */
+.ms-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  color: #00ff99;
+}
+
+/* Main card */
+.ms-box {
+  display: flex;
+  gap: 30px;
+  width: 95%;
+  max-width: 1100px;
+  padding: 40px;
+  background: rgba(0, 0, 0, 0.9);
+  border-radius: 20px;
+  box-shadow: 0 0 25px #00ff99;
+}
+
+/* Left form */
+.ms-left {
+  width: 35%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ms-left p {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.ms-left input {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #00ff99;
+  background: black;
+  color: #00ff99;
+}
+
+.ms-left button {
+  margin-top: 10px;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  background: #00ff99;
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.ms-left button:hover {
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  color: #00ff99;
+  box-shadow: 0 0 10px #00ff99, 0 0 20px #00ff99;
+}
+
+
+/* Right table */
+.ms-right {
+  width: 65%;
+  overflow-x: auto;
+}
+
+.ms-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.ms-table th,
+.ms-table td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #00ff9933;
+}
+
+.ms-table button {
+  padding: 6px 14px;
+  border-radius: 8px;
+  border: none;
+  background: #ff5252;
+  color: black;
+  cursor: pointer;
+}
+
+.ms-table button:hover {
+  background: black;
+  color: #ff5252;
+  box-shadow: 0 0 10px #ff5252;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .ms-box {
+    flex-direction: column;
+  }
+
+  .ms-left,
+  .ms-right {
+    width: 100%;
+  }
+}

@@ -1,0 +1,249 @@
+/* Wrapper with linear gradient background */
+.fp-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  color: #00ff99; /* Neon green text */
+  font-family: 'Arial', sans-serif;
+}
+
+/* Card / Box */
+.fp-box {
+  display: flex;
+  background-color: #111;
+  border-radius: 10px;
+  overflow: hidden;
+  max-width: 900px;
+  width: 100%;
+  box-shadow: 0 0 20px #00ff99;
+}
+
+/* Left & Right Sections */
+.fp-left, .fp-right {
+  flex: 1;
+  padding: 40px;
+}
+
+/* Image on left */
+.fp-left img {
+  width: 100%;
+  max-width: 300px;
+  margin-bottom: 20px;
+}
+
+/* Form styling */
+.fp-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.fp-form label {
+  margin-bottom: 5px;
+}
+
+.fp-form input {
+  padding: 10px;
+  margin-bottom: 20px;
+  border: 1px solid #00ff99;
+  border-radius: 5px;
+  background-color: #000;
+  color: #00ff99;
+}
+
+.fp-form input::placeholder {
+  color: #00ff99;
+}
+
+/* Button normal */
+.fp-form button {
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  background-color: #00ff99; /* Normal neon green */
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Button hover with gradient + neon glow */
+.fp-form button:hover {
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  color: #00ff99;
+  box-shadow: 0 0 10px #00ff99, 0 0 20px #00ff99;
+}
+/* Exam control*/
+/* ===== PAGE BACKGROUND ===== */
+.exam-page {
+  min-height: 100vh;
+  padding: 40px;
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  font-family: Arial, sans-serif;
+  color: #00ff99;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* ===== CARD CONTAINER ===== */
+.card {
+  background-color: #111;
+  border-radius: 12px;
+  padding: 25px;
+  box-shadow: 0 0 20px #00ff99;
+}
+
+/* ===== HEADINGS ===== */
+.card h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  text-shadow: 0 0 8px #00ff99;
+}
+
+/* ===== FORM ===== */
+.card form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+
+/* Inputs & Select */
+.card input,
+.card select {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #00ff99;
+  background-color: #000;
+  color: #00ff99;
+}
+
+.card input::placeholder {
+  color: #00ff99;
+}
+
+.card select option {
+  background-color: #000;
+  color: #00ff99;
+}
+
+/* Submit Button */
+.card form button {
+  grid-column: span 2;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  background-color: #00ff99;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Button Hover Glow */
+.card form button:hover {
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  color: #00ff99;
+  box-shadow: 0 0 10px #00ff99, 0 0 20px #00ff99;
+}
+
+/* ===== TABLE ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+thead {
+  background-color: #000;
+}
+
+th,
+td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid #00ff99;
+}
+
+th {
+  text-shadow: 0 0 5px #00ff99;
+}
+
+tbody tr:hover {
+  background-color: rgba(0, 255, 153, 0.08);
+}
+
+/* ===== STATUS BADGE ===== */
+.badge {
+  padding: 5px 10px;
+  border-radius: 4px;
+  background-color: #555;
+  color: #fff;
+  font-size: 0.9rem;
+}
+
+.badge.green {
+  background-color: #00ff99;
+  color: #000;
+  font-weight: bold;
+}
+
+/* ===== ACTION BUTTONS ===== */
+td button {
+  padding: 6px 10px;
+  margin: 0 4px;
+  border-radius: 4px;
+  border: 1px solid #00ff99;
+  background: transparent;
+  color: #00ff99;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+td button:hover {
+  background-color: #00ff99;
+  color: #000;
+  box-shadow: 0 0 8px #00ff99;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .card form {
+    grid-template-columns: 1fr;
+  }
+
+  .card form button {
+    grid-column: span 1;
+  }
+}
+/* ===== EXTRA BADGE COLORS ===== */
+.badge.red {
+  background-color: #ff4d4d;
+  color: #000;
+  font-weight: bold;
+}
+
+.badge.gray {
+  background-color: #888;
+  color: #000;
+  font-weight: bold;
+}
+/* audit-logs */
+/* Audit emphasis */
+table td {
+  font-size: 0.95rem;
+}
+
+/* Pending / Resolved already uses badge colors */
+.badge.red {
+  background-color: #ff4d4d;
+  color: #000;
+  font-weight: bold;
+}
+
+.badge.green {
+  background-color: #00ff99;
+  color: #000;
+  font-weight: bold;
+}

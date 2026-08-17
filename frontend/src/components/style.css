@@ -1,0 +1,178 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* Page base */
+body {
+  background-color: #000;
+  color: #e7e7e7;
+}
+
+/* Dashboard layout */
+.dashboard {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 240px;
+  background: #0f0f0f;
+  padding: 2rem;
+}
+
+.sidebar h2 {
+  margin-bottom: 2rem;
+  font-weight: 500;
+  color: #00ff99;
+  text-shadow: 0 0 6px #00ff99, 0 0 12px #00ff99;
+}
+
+.sidebar ul {
+  list-style: none;
+}
+
+.sidebar ul li {
+  padding: 0.8rem 0;
+}
+
+.sidebar ul li a {
+  text-decoration: none;
+  color: #9a9a9a;
+  display: block;
+  transition: color 0.3s ease, padding-left 0.3s ease, text-shadow 0.3s ease;
+}
+
+.sidebar ul li a:hover {
+  color: #ffffff;
+  padding-left: 6px;
+  text-shadow: 0 0 6px #00ff99, 0 0 12px #00ff99;
+}
+
+.sidebar ul li a.active {
+  color: #00ff99;
+  font-weight: 500;
+  text-shadow: 0 0 6px #00ff99, 0 0 12px #00ff99;
+}
+
+/* Main content */
+.main {
+  flex: 1;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Top bar */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+}
+
+.logout {
+  padding: 0.5rem 1.5rem;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  background: #00ff99;
+  color: #000;
+  font-weight: 600;
+  transition: 0.3s;
+  box-shadow: 0 0 5px #00ff99, 0 0 10px #00ff99;
+}
+
+.logout:hover {
+  background: #00cc7a;
+  box-shadow: 0 0 15px #00ff99, 0 0 25px #00ff99;
+}
+
+/* Cards section */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+}
+.card {
+  background: #111;
+  padding: 2rem;
+  border-radius: 20px;
+  font-size: 1.2rem;
+  text-align: center;
+  box-shadow: 0 0 10px rgba(0, 255, 153, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, color 0.3s ease, text-shadow 0.3s ease;
+  color: #00ff99; /* card text color */
+}
+.card:hover {
+ transform: translateY(-4px) scale(1.02);
+  box-shadow:
+    0 0 10px rgba(0, 255, 153, 0.6),
+    0 0 20px rgba(0, 255, 153, 0.4),
+    0 0 30px rgba(0, 255, 153, 0.2);
+  color: #00ff99;
+  /* hover glow color */
+}
+
+.card span {
+  display: block;
+  margin-top: 1rem;
+  font-size: 2rem;
+  color: #7f42a7 !important; /* force span color */
+  font-weight: 600;
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+.card:hover span {
+  color: #00ff99; /* hover glow color */
+  text-shadow: 0 0 6px #00ff99, 0 0 12px #00ff99;
+}
+
+
+/* Pie chart section */
+.chart-section {
+  margin-top: 3rem;
+  padding: 2rem;
+  background: #111;
+  border-radius: 16px;
+  box-shadow: 0 0 20px rgba(0, 255, 153, 0.4);
+}
+
+.chart-section h2 {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #00ff99;
+  font-weight: 500;
+}
+
+/* Chart container */
+.chart-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.chart-container canvas {
+  max-width: 220px;   /*reduced from 320px */
+  max-height: 220px;  /* keeps it perfectly round */
+}
+
+
+/* Responsive */
+@media (max-width: 768px) {
+  .sidebar {
+    display: none;
+  }
+
+  .main {
+    padding: 1.5rem;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,189 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background: black;
+    color: #e7e7e7;
+    font-family: system-ui;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+.image-project{
+    position: absolute;
+    top: 0;
+    right: 0;
+    opacity: 0.35;
+    z-index: -1;
+}
+
+.layer-blur{
+    position: absolute;
+    top: 20%;
+    right: 0;
+    width: 30rem;
+    height: 0;
+    box-shadow: 0 0 700px 15px white;
+    transform: rotate(-30deg);
+    z-index: -1;
+}
+
+.container{
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 3rem;
+    position: relative;
+    min-height: 100vh;
+}
+
+/* ===== HEADER ===== */
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 0;
+}
+
+.logo{
+    font-size: 2.2rem;
+    font-weight: 300;
+}
+
+nav{
+    display: flex;
+    gap: 2rem;
+}
+
+nav a{
+    text-decoration: none;
+    color: gray;
+    font-size: 0.9rem;
+    letter-spacing: 0.1em;
+}
+
+nav a:hover{
+    color: white;
+}
+
+.btn-signing{
+    background: #bfbfbf;
+    border: none;
+    padding: 0.6rem 1.8rem;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+/* Tag */
+.tag-box{
+    width: 140px;
+    height: 28px;
+    border-radius: 50px;
+    background: linear-gradient(to right,#6b6b6b,#7f42a7,#6600c5);
+    padding: 2px;
+    margin-bottom: 1.2rem;
+}
+
+.tag{
+    background: black;
+    height: 100%;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.65rem;
+    letter-spacing: 0.2em;
+}
+
+.description{
+    margin-top: 1rem;
+    max-width: 500px;
+    line-height: 1.7;
+    color: #cfcfcf;
+}
+
+.buttons{
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.btn-get-started{
+    border: 1px solid #333;
+    padding: 0.6rem 1.4rem;
+    border-radius: 30px;
+    text-decoration: none;
+    color: white;
+    font-size: 0.9rem;
+}
+
+.btn-signing-main{
+    background: #e0e0e0;
+    color: black;
+    padding: 0.6rem 1.8rem;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.brain{
+    position: absolute;
+    top: 60px;
+    left: 700px;
+    width: 800px;
+    height: 700px;
+}
+
+.content{
+    margin-top: 6rem;
+}
+
+/* ===== PARALLAX ===== */
+.parallax{
+    height: 100vh;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.parallax-content{
+    background: rgba(0,0,0,0.6);
+    padding: 30px 60px;
+    border-radius: 12px;
+}
+
+.parallax-content h1{
+    font-size: 3rem;
+}
+/* ===== FLOATING EFFECT FOR BRAIN ===== */
+.brain{
+    animation: floatBrain 4s ease-in-out infinite;
+}
+
+@keyframes floatBrain {
+    0% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+    100% {
+        transform: translateY(0px);
+    }
+}
+/* ===== Cursor Glow ===== */
+.cursor-glow {
+    position: fixed;
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, rgba(127,66,167,0.4), transparent 70%);
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+    z-index: 9999;
+}

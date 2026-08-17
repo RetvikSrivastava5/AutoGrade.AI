@@ -1,0 +1,163 @@
+/* Full page wrapper with gradient background */
+.ffp-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  font-family: 'Arial', sans-serif;
+  color: #00ff99;
+}
+
+/* Card / box styling */
+.ffp-box {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: rgba(0, 0, 0, 0.9);
+  border-radius: 20px;
+  overflow: hidden;
+  max-width: 450px;
+  width: 90%;
+  padding: 50px 30px;
+  box-shadow: 0 0 30px #00ff99, 0 0 60px #00ff99;
+  transition: all 0.4s ease;
+}
+
+/* Neon glow background for card using pseudo-element */
+.ffp-box::before {
+  content: "";
+  position: absolute;
+  top: -15px;
+  left: -15px;
+  right: -15px;
+  bottom: -15px;
+  z-index: -1;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  filter: blur(25px);
+  opacity: 0.85;
+  transition: all 0.4s ease;
+}
+
+/* Glow effect on hover */
+.ffp-box:hover::before {
+  filter: blur(40px);
+  opacity: 1;
+}
+
+/* Left section (form wrapper) */
+.ffp-left {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+/* Form inside card */
+.ffp-form {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+/* Labels */
+.ffp-form label {
+  margin-bottom: 8px;
+  font-weight: bold;
+  color: #00ff99;
+  align-self: flex-start;
+  font-size: 16px;
+  text-shadow: 0 0 5px #00ff99;
+}
+
+/* Password field wrapper */
+.password-field {
+  position: relative;
+  width: 100%;
+  max-width: 300px;
+  margin-bottom: 20px;
+}
+
+/* Inputs */
+.ffp-form input {
+  padding: 12px 40px 12px 12px; /* leave space for toggle */
+  width: 100%;
+  border: 1px solid #00ff99;
+  border-radius: 8px;
+  background-color: #000;
+  color: #00ff99;
+  font-size: 16px;
+  outline: none;
+  transition: 0.3s;
+}
+
+.ffp-form input::placeholder {
+  color: #00ff99;
+  opacity: 0.7;
+}
+
+.ffp-form input:focus {
+  border-color: #00ff99;
+  box-shadow: 0 0 10px #00ff99;
+}
+
+/* Show/Hide toggle */
+.toggle-password {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #00ff99;
+  font-size: 14px;
+  cursor: pointer;
+  user-select: none;
+  transition: all 0.3s;
+}
+
+.toggle-password:hover {
+  text-shadow: 0 0 10px #00ff99;
+}
+
+/* Submit button */
+.ffp-form button {
+  padding: 12px;
+  width: 100%;
+  max-width: 300px;
+  border: none;
+  border-radius: 8px;
+  background-color: #00ff99;
+  color: #000;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  transition: all 0.4s ease;
+  box-shadow: 0 0 15px #00ff99, 0 0 30px #00ff99;
+}
+
+.ffp-form button:hover {
+  background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+  color: #00ff99;
+  box-shadow: 0 0 25px #00ff99, 0 0 50px #00ff99;
+  transform: translateY(-2px);
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  .ffp-box {
+    padding: 30px 20px;
+  }
+
+  .ffp-form input,
+  .ffp-form button {
+    font-size: 14px;
+  }
+
+  .ffp-form label {
+    font-size: 14px;
+  }
+}
